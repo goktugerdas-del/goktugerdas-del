@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,50:0f3460,100:00b4d8&height=230&section=header&text=H%C3%BCseyin%20G%C3%B6ktu%C4%9F%20Erda%C5%9F&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=60&descSize=18" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:00c853&height=230&section=header&text=H%C3%BCseyin%20G%C3%B6ktu%C4%9F%20Erda%C5%9F&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=60&descSize=18" alt="header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=560&lines=Computer+Engineering+%40+Kocaeli+University;Learning+Java+and+web+development;Building+small+projects+one+at+a+time)](https://github.com/goktugerdas-del)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=560&lines=%3E+Computer+Engineering+%40+Kocaeli+University;%3E+Learning+Java+and+web+development;%3E+Building+small+projects+one+at+a+time)](https://github.com/goktugerdas-del)
 
 </div>
 
@@ -32,4 +32,4 @@
   <a href="https://github.com/goktugerdas-del"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0f3460,100:0a192f&height=100&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:0d1117,100:000000&height=100&section=footer" alt="footer" />
