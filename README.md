@@ -37,5 +37,3 @@
 [![GitHub Streak](https://streak-stats.demolab.com?user=goktugerdas-del&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=FFFFFF&dates=888888)](https://git.io/streak-stats)
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:0d1117,100:000000&height=100&section=footer" alt="footer" />
