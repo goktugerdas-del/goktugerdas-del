@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&pause=1200&color=FFFFFF&center=true&vCenter=true&width=480&height=26&lines=%3E+Computer+Engineering+%40+Kocaeli+University)](https://github.com/goktugerdas-del)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=13&pause=1200&color=00FF41&center=true&vCenter=true&width=480&height=26&lines=%3E+Computer+Engineering+%40+Kocaeli+University)](https://github.com/goktugerdas-del)
 
 </div>
 
