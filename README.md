@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&section=header&text=H%C3%BCseyin%20G%C3%B6ktu%C4%9F%20Erda%C5%9F%20%C2%B7%20Computer%20Engineering&fontSize=20&fontColor=ffffff&fontAlignY=50" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&section=header&text=H%C3%BCseyin%20G%C3%B6ktu%C4%9F%20Erda%C5%9F&fontSize=20&fontColor=ffffff&fontAlignY=50" alt="header" />
 
 <div align="center">
 
