@@ -1,4 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=header&text=~%24%20H%C3%BCseyin%20G%C3%B6ktu%C4%9F%20Erda%C5%9F_&fontSize=20&fontColor=3fb950&fontAlignY=50" alt="header" />
+<div align="center">
+
+[![Name](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&repeat=false&color=FFFFFF&background=000000&center=true&vCenter=true&width=900&height=70&lines=H%C3%BCseyin+G%C3%B6ktu%C4%9F+Erda%C5%9F)](https://github.com/goktugerdas-del)
+
+</div>
 
 <div align="center">
 
