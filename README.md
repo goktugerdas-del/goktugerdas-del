@@ -27,6 +27,8 @@
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [**JavaProjects**](https://github.com/goktugerdas-del/JavaProjects) | Java practice exercises: console output and user input with `Scanner` | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| [**C-Practice**](https://github.com/goktugerdas-del/C-Practice) | C programs grouped by topic: conditions, loops, arrays, strings, functions, pointers, structs and file I/O | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
+| [**CSharp-Practice**](https://github.com/goktugerdas-del/CSharp-Practice) | C# console programs on the same topics, plus classes, properties, enums and collections | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
 
 ## 📫 Contact
 
