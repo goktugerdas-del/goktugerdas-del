@@ -19,7 +19,7 @@
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=c,cs,java,html,css,js,git,github&theme=dark" alt="tech stack" />
 </p>
 
 ## 📂 Projects
