@@ -26,9 +26,11 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**JavaProjects**](https://github.com/goktugerdas-del/JavaProjects) | Java practice exercises: console output and user input with `Scanner` | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| [**JavaProjects**](https://github.com/goktugerdas-del/JavaProjects) | Java practice exercises: console input, type casting, text operations and an object-oriented employee management system | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | [**C-Practice**](https://github.com/goktugerdas-del/C-Practice) | C programs grouped by topic: conditions, loops, arrays, strings, functions, pointers, structs and file I/O | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
 | [**CSharp-Practice**](https://github.com/goktugerdas-del/CSharp-Practice) | C# console programs on the same topics, plus classes, properties, enums and collections | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| [**TechnicianScheduler**](https://github.com/goktugerdas-del/TechnicianScheduler) | Console simulation of technicians assigned to repair tasks, with Shortest Job, Priority, Round Robin and a custom location-aware scheduling algorithm | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
+| [**PlanetPostmen**](https://github.com/goktugerdas-del/PlanetPostmen) | Object-oriented simulation of delivery robots on an alien planet, with a Swing GUI that replays the run step by step | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 
 ## 📫 Contact
 
